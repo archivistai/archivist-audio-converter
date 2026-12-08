@@ -237,7 +237,7 @@ select option {
 
 .file-row {
   display: grid;
-  grid-template-columns: 1fr auto 118px auto;
+  grid-template-columns: minmax(0, 1fr) auto 118px auto;
   grid-template-areas:
     "name meter status cancel"
     "detail detail detail detail";
@@ -306,6 +306,8 @@ select option {
   text-align: right;
   color: var(--text-dim);
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .file-row.state-done .file-row__status {
